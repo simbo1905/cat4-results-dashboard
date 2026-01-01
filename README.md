@@ -5,12 +5,12 @@ A simple, standalone HTML dashboard for visualizing CAT4 (Cognitive Abilities Te
 ## Screenshots
 
 ### Report View
-![Report View](screenshots/report-view.png)
+![Report View](assets/report-view.png)
 
 View individual score breakdowns with visual bars showing performance relative to national average.
 
 ### Radar View
-![Radar View](screenshots/radar-view.png)
+![Radar View](assets/radar-view.png)
 
 Compare multiple children's cognitive profiles on a radar chart.
 
@@ -142,13 +142,3 @@ Update the `color` field with any hex color code:
 - No build step or server required
 - Works offline after first load (CDN scripts are cached)
 
----
-
-## Generating Screenshots
-
-To capture screenshots for documentation:
-
-1. Open the dashboard in Chrome
-2. Press `Cmd+Shift+P` (Mac) or `Ctrl+Shift+P` (Windows)
-3. Type "screenshot" and select "Capture full size screenshot"
-4. Save to `screenshots/` folder
